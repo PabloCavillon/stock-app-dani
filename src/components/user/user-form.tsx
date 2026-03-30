@@ -48,7 +48,7 @@ export default function UserForm({ user }: { user?: SerializedUser }) {
     return (
         <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-5 max-w-sm">
             <div className="flex flex-col gap-1">
-                <label className="text-sm font-medium text-gray-700">Username</label>
+                <label className="text-sm font-medium text-gray-700">Usuario</label>
                 <input
                     {...register("username")}
                     className="border border-gray-200 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-gray-900"
@@ -57,7 +57,7 @@ export default function UserForm({ user }: { user?: SerializedUser }) {
             </div>
 
             <div className="flex flex-col gap-1">
-                <label className="text-sm font-medium text-gray-700">Role</label>
+                <label className="text-sm font-medium text-gray-700">Rol</label>
                 <select
                     {...register("role")}
                     className="border border-gray-200 rounded-lg px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-gray-900 bg-white"
@@ -72,7 +72,7 @@ export default function UserForm({ user }: { user?: SerializedUser }) {
 
             <div className="flex flex-col gap-1">
                 <label className="text-sm font-medium text-gray-700">
-                    Password{" "}
+                    Contraseña{" "}
                     {isEditing && <span className="text-gray-400 font-normal">(leave blank to keep current)</span>}
                 </label>
                 <input
@@ -91,14 +91,14 @@ export default function UserForm({ user }: { user?: SerializedUser }) {
                     disabled={isSubmitting}
                     className="bg-gray-900 text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-gray-700 disabled:opacity-50 transition-colors"
                 >
-                    {isSubmitting ? "Saving..." : isEditing ? "Save changes" : "Create user"}
+                    {isSubmitting ? "Guardando..." : isEditing ? "Guardar cambios" : "Crear usuario"}
                 </button>
                 <button
                     type="button"
                     onClick={() => router.back()}
                     className="text-sm font-medium text-gray-500 hover:text-gray-900 px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors"
                 >
-                    Cancel
+                    Cancelar
                 </button>
             </div>
         </form>

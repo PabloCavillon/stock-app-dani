@@ -3,7 +3,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: {
-        template: '%s | Projaska', 
+        template: '%s | Cuarzo', 
         default: 'Dashboard | Cuarzo', 
     },
     description: "Sistema de gestión de inventario profesional",
