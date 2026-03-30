@@ -3,8 +3,8 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: {
-        template: '%s | Projaska', // El %s se reemplaza por el título de la página hija
-        default: 'Dashboard | Projaska', // Título si la página hija no define uno
+        template: '%s | Projaska', 
+        default: 'Dashboard | Cuarzo', 
     },
     description: "Sistema de gestión de inventario profesional",
 };
